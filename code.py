@@ -50,5 +50,3 @@ print(f"Diferencia de goles: {dg}")
 #     elif caracter == " ":
 #         en_palabra = False
 # print("El numero de palabras es", contador)
-    
-    
