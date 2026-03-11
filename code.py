@@ -52,3 +52,5 @@ print(f"Diferencia de goles: {dg}")
 # print("El numero de palabras es", contador)
 
 #ffsfsfsfsfsfs
+
+
